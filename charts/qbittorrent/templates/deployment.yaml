@@ -59,6 +59,8 @@ spec:
               value: {{ .Values.permissions.uid | quote }}
             - name: PGID
               value: {{ .Values.permissions.gid | quote }}
+            - name: UMASK
+              value: {{ .Values.permissions.umask | quote }}
             - name: TZ
               value: {{ .Values.timezone | quote }}
             - name: WEBUI_PORT

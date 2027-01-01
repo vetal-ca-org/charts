@@ -24,6 +24,7 @@
 |---|---|---|
 | `image.tag` | `""` (`appVersion`) | linuxserver tag |
 | `permissions.uid` / `.gid` | `1000` | `PUID` / `PGID` |
+| `permissions.umask` | `"022"` | `UMASK`, mode mask of downloaded files; `"002"` for group write |
 | `timezone` | `UTC` | `TZ` |
 | `hostNetwork` | `false` | Node network namespace (adds `dnsPolicy: ClusterFirstWithHostNet`) |
 | `webui.port` | `8080` | Web UI port |
