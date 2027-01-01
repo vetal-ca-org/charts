@@ -17,6 +17,9 @@ timezone: "UTC"
 permissions:
   uid: 1000
   gid: 1000
+  # Mode mask of downloaded files and folders (linuxserver UMASK), a quoted string.
+  # "002" lets the group write too, e.g. for Samba users who share the group.
+  umask: "022"
 
 # Use the node's network namespace: qBittorrent binds the node's IPv4 and IPv6
 # addresses directly (peer port and Web UI on the node, no NAT, UPnP works).
